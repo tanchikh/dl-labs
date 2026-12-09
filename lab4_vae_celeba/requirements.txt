@@ -1,0 +1,9 @@
+torch>=2.1
+torchvision>=0.16
+pytorch-msssim>=1.0
+lpips>=0.1.4
+constriction>=0.4
+pillow
+numpy
+matplotlib
+pandas
